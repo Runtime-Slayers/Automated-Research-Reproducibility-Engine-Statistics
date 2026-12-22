@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Automated-Research-Reproducibility-Engine-Statistics"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Automated-Research-Reproducibility-Engine-Statistics)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Automated-Research-Reproducibility-Engine-Statistics"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
